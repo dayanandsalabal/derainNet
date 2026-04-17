@@ -1,0 +1,23 @@
+# DerainNet v3 — Python Requirements
+# Install with: pip install -r requirements.txt
+#
+# Note: This project is designed to run on Google Colab with a T4 GPU.
+# PyTorch is pre-installed on Colab. If running locally, install the
+# appropriate CUDA-enabled PyTorch version from https://pytorch.org/get-started/locally/
+
+# Core deep learning framework
+# (Pre-installed on Colab; for local install visit https://pytorch.org)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing
+Pillow>=9.0.0
+
+# Numerical computing
+numpy>=1.23.0
+
+# Plotting and visualisation
+matplotlib>=3.5.0
+
+# Google Colab utilities (only needed in Colab environment)
+# google-colab  # pre-installed on Colab, not available via pip outside Colab
